@@ -1,0 +1,17 @@
+# Python 字节码缓存 / 虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# 运行输出（导出图默认写回各模块目录）
+*.log

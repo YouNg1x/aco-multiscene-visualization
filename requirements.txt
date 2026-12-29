@@ -1,0 +1,6 @@
+# TSP_ACO 运行与求解仅需标准库 tkinter；MAZE_ACO 同上。
+# 以下依赖用于 EDGE_ACO 全部功能，以及 MAZE_ACO / TSP_ACO 的「导出高清论文图 (300 DPI)」功能。
+numpy
+opencv-python
+pillow
+matplotlib
